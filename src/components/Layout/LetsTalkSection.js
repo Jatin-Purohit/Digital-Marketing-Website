@@ -73,7 +73,6 @@ const LetsTalkSection = () => {
           >
             <Button
               onClick={handleWhatsApp}
-              variant="primary"
               size="lg"
               className="group hover:bg-white hover:text-black  rounded-3xl"
             >
@@ -84,7 +83,6 @@ const LetsTalkSection = () => {
 
             <Link to="/contact">
               <Button
-                variant="secondary"
                 size="lg"
                 className="group hover:bg-white hover:text-black bg-[#dc2751] border-none rounded-3xl"
               >

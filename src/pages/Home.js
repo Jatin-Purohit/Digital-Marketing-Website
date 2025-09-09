@@ -254,7 +254,6 @@ const Home = () => {
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
                 <Button
-                  variant="secondary"
                   size="lg"
                   className="group hover:bg-white hover:text-black bg-[#dc2751] border-none rounded-3xl"
                 >
@@ -302,7 +301,7 @@ const Home = () => {
                 whileHover={{ scale: 1.05, y: -5 }}
                 className="text-center group"
               >
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-black text-white rounded-lg mb-4 shadow-lg group-hover:bg-yellow transition-all duration-300">
+                <div className="inline-flex items-center justify-center w-20 h-20 bg-black text-white rounded-3xl mb-4 shadow-lg group-hover:bg-yellow transition-all duration-300">
                   <stat.icon className="w-10 h-10" />
                 </div>
                 <motion.div
@@ -362,12 +361,12 @@ const Home = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1, duration: 0.8 }}
                 whileHover={{ y: -10 }}
-                className="group cursor-pointer rounded-lg "
+                className="group cursor-pointer rounded-3xl "
                 onClick={() => (window.location.href = "/services")}
               >
                 <Card className="p-8 h-full relative overflow-hidden group-hover:bg-[#dc2751] border-none rounded-3xl">
                   <motion.div
-                    className="inline-flex items-center justify-center w-16 h-16 bg-[#dc2751] group-hover:bg-white  group-hover:text-black  text-white rounded-lg mb-6 shadow-lg group-hover:bg-yellow transition-all duration-300 border-none rounded-3xl"
+                    className="inline-flex items-center justify-center w-16 h-16 bg-[#dc2751] group-hover:bg-white  group-hover:text-black  text-white  mb-6 shadow-lg group-hover:bg-yellow transition-all duration-300 border-none rounded-3xl"
                     whileHover={{ scale: 1.1 }}
                   >
                     {service.icon}
@@ -537,16 +536,15 @@ const Home = () => {
                 onClick={handleWhatsApp}
                 variant="primary"
                 size="lg"
-                className="group hover:bg-white hover:text-black  rounded-3xl"
+                className=" hover:bg-white hover:text-black  rounded-3xl"
               >
                 <MessageCircle className="mr-2 w-5 h-5" />
                 Start Your Journey
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
               <Button
-                variant="secondary"
                 size="lg"
-                className="group hover:bg-white hover:text-black bg-[#dc2751] border-none rounded-3xl"
+                className=" hover:bg-white hover:text-black bg-[#dc2751] border-none rounded-3xl"
               >
                 <Play className="mr-2 w-5 h-5" />
                 Watch Our Story
