@@ -124,10 +124,10 @@ const About = () => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="pt-20 bg-black text-white"
+      className="pt-20  text-white"
     >
       {/* Hero Section */}
-      <section className="py-20 bg-black">
+      <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -142,8 +142,12 @@ const About = () => {
                 We're a passionate team of digital marketing experts dedicated
                 to helping businesses succeed in the digital world.
               </p>
-              <Button onClick={handleWhatsApp} variant="primary" size="lg">
-                <MessageCircle className="mr-2 w-5 h-5" />
+              <Button
+                onClick={handleWhatsApp}
+                size="lg"
+                className="text-black bg-black/30 hover:bg-white hover:text-black  rounded-3xl"
+              >
+                <MessageCircle className="mr-2 w-5 h-5 " />
                 Let's Talk
               </Button>
             </motion.div>
@@ -175,7 +179,7 @@ const About = () => {
                 transition={{ delay: index * 0.1 }}
                 className="text-center"
               >
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-black text-white rounded-lg mb-4">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-black text-white rounded-3xl mb-4">
                   <stat.icon className="w-8 h-8" />
                 </div>
                 <div className="text-3xl font-bold text-black mb-2">
@@ -189,10 +193,10 @@ const About = () => {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20 bg-black">
+      <section className="py-20 ">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <Card className="p-8">
+            <Card className="p-8 rounded-3xl">
               <h2 className="text-3xl font-bold mb-6 text-black">
                 Our Mission
               </h2>
@@ -204,7 +208,7 @@ const About = () => {
                 here to make that happen.
               </p>
             </Card>
-            <Card className="p-8">
+            <Card className="p-8 rounded-3xl">
               <h2 className="text-3xl font-bold mb-6 text-black">Our Vision</h2>
               <p className="text-gray-600 text-lg leading-relaxed">
                 To be the leading digital marketing agency that transforms how
@@ -242,8 +246,8 @@ const About = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <Card className="p-8 text-center h-full">
-                  <div className="inline-flex items-center justify-center w-16 h-16 bg-black text-white rounded-lg mb-6">
+                <Card className="p-8 text-center h-full rounded-3xl">
+                  <div className="inline-flex items-center justify-center w-16 h-16 bg-black text-white rounded-3xl mb-6">
                     <value.icon className="w-8 h-8" />
                   </div>
                   <h3 className="text-xl font-semibold mb-4 text-black">
@@ -258,7 +262,7 @@ const About = () => {
       </section>
 
       {/* Timeline */}
-      <section className="py-20 bg-black">
+      <section className="py-20 ">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -282,12 +286,12 @@ const About = () => {
                 transition={{ delay: index * 0.2 }}
                 className="mb-12"
               >
-                <Card className="p-6">
+                <Card className="p-6 rounded-3xl">
                   <div className="flex items-center mb-4">
-                    <div className="bg-yellow text-white px-4 py-2 rounded-lg font-bold mr-4">
+                    <div className="bg-yellow text-black px-4 py-2 rounded-lg font-bold mr-4">
                       {item.year}
                     </div>
-                    <h3 className="text-xl font-semibold text-black">
+                    <h3 className="text-xl font-semibold text-gray-800">
                       {item.title}
                     </h3>
                   </div>
@@ -325,7 +329,7 @@ const About = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <Card className="overflow-hidden">
+                <Card className="overflow-hidden rounded-3xl">
                   <img
                     src={member.image || "/placeholder.svg"}
                     alt={member.name}
@@ -348,7 +352,7 @@ const About = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-black">
+      <section className="py-20">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -363,11 +367,15 @@ const About = () => {
               presence and drive real results for your business.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button onClick={handleWhatsApp} variant="primary" size="lg">
+              <Button
+                onClick={handleWhatsApp}
+                size="lg"
+                className="rounded-3xl  bg-black  hover:bg-white hover:text-black"
+              >
                 <MessageCircle className="mr-2 w-5 h-5" />
                 Start Conversation
               </Button>
-              <Button variant="secondary" size="lg">
+              <Button size="lg" className="rounded-3xl hover:text-black">
                 View Our Work
               </Button>
             </div>

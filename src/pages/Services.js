@@ -264,9 +264,8 @@ const Services = () => {
                       Get Quote
                     </Button>
                     <Button
-                      variant="secondary"
                       size="sm"
-                      className="flex-1 hover:bg-white hover:text-black bg-[#dc2751] border-none rounded-3xl"
+                      className="flex-1 hover:bg-white hover:text-black text-white bg-[#dc2751] border-none rounded-3xl"
                     >
                       Learn More
                       <ArrowRight className="ml-2 w-4 h-4" />

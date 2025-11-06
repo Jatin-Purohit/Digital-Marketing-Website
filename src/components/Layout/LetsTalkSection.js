@@ -23,7 +23,7 @@ const LetsTalkSection = () => {
   };
 
   return (
-    <section className="bg-black py-24 relative overflow-hidden">
+    <section className="bg-black/40 py-24 relative overflow-hidden">
       <div className="container mx-auto px-4 text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 50 }}

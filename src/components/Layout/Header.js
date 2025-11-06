@@ -22,19 +22,19 @@ const Header = () => {
   const navItems = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    // { name: "Works", path: "/works" },
-    // { name: "About", path: "/about" },
-    // {
-    //   name: "Pages",
-    //   dropdown: [
-    //     { name: "Pricing", path: "/pricing" },
-    //     { name: "Team", path: "/team" },
-    //     { name: "Events", path: "/events" },
-    //     { name: "Testimonials", path: "/testimonials" },
-    //     { name: "Gallery", path: "/gallery" },
-    //     { name: "FAQs", path: "/faqs" },
-    //   ],
-    // },
+    { name: "Works", path: "/works" },
+    { name: "About", path: "/about" },
+    {
+      name: "Pages",
+      dropdown: [
+        { name: "Pricing", path: "/pricing" },
+        { name: "Team", path: "/team" },
+        { name: "Events", path: "/events" },
+        { name: "Testimonials", path: "/testimonials" },
+        { name: "Gallery", path: "/gallery" },
+        { name: "FAQs", path: "/faqs" },
+      ],
+    },
     // { name: "Blog", path: "/blogs" },
     // { name: "Contact", path: "/contact" },
   ];

@@ -143,10 +143,10 @@ const Works = () => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="pt-20 bg-black text-white"
+      className="pt-20  text-white"
     >
       {/* Hero Section */}
-      <section className="py-20 bg-black">
+      <section className="py-20 ">
         <div className="container mx-auto px-4 text-center">
           <motion.h1
             initial={{ y: 30, opacity: 0 }}
@@ -169,9 +169,9 @@ const Works = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <section className="py-16 ">
+        <div className="container mx-auto px-4 py-4 bg-white/20">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center ">
             {[
               { number: "500+", label: "Projects Completed" },
               { number: "200+", label: "Happy Clients" },
@@ -185,10 +185,10 @@ const Works = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <div className="text-3xl font-bold text-black mb-2">
+                <div className="text-3xl font-bold text-white mb-2">
                   {stat.number}
                 </div>
-                <div className="text-gray-600">{stat.label}</div>
+                <div className="text-white/40">{stat.label}</div>
               </motion.div>
             ))}
           </div>
@@ -196,18 +196,18 @@ const Works = () => {
       </section>
 
       {/* Filter Section */}
-      <section className="py-12 bg-white">
+      <section className="py-12">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-between mb-8">
             {/* Search */}
             <div className="relative flex-1 max-w-md">
-              <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
+              <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5 " />
               <input
                 type="text"
                 placeholder="Search projects..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-yellow focus:border-transparent text-black"
+                className="w-full pl-10 pr-4 py-3 rounded-3xl border border-gray-300  focus:ring-2 focus:ring-yellow focus:border-transparent text-black"
               />
             </div>
 
@@ -229,15 +229,15 @@ const Works = () => {
           </div>
 
           {/* Category Tabs */}
-          <div className="flex flex-wrap gap-2 mb-8">
+          <div className="flex flex-wrap gap-2 mb-8 px-4 py-4 bg-white/20">
             {categories.map((category) => (
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`px-4 py-2 rounded-lg transition-colors duration-300 ${
+                className={`px-4 py-2 rounded-3xl transition-colors duration-300 ${
                   selectedCategory === category
-                    ? "bg-yellow text-white"
-                    : "bg-gray-100 text-gray-600 hover:bg-yellow hover:text-white"
+                    ? "border border-black text-white "
+                    : "bg-gray-100 text-gray-600 hover:bg-yellow hover:text-black"
                 }`}
               >
                 {category}
@@ -250,7 +250,7 @@ const Works = () => {
       {/* Projects Grid */}
       <section className="pb-20 bg-black">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 border-none">
             {filteredProjects.map((project, index) => (
               <motion.div
                 key={project.id}
@@ -259,7 +259,7 @@ const Works = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <Card className="overflow-hidden group cursor-pointer">
+                <Card className="overflow-hidden group cursor-pointer rounded-3xl">
                   <div className="relative overflow-hidden">
                     <img
                       src={project.image || "/placeholder.svg"}
@@ -302,14 +302,16 @@ const Works = () => {
                     </div>
 
                     <div className="flex space-x-2">
-                      <Button size="sm" className="flex-1">
+                      <Button
+                        size="sm"
+                        className="flex-1 text-black bg-black/30 hover:bg-white hover:text-black  rounded-3xl"
+                      >
                         View Details
                       </Button>
                       <Button
-                        variant="secondary"
                         size="sm"
                         onClick={() => handleWhatsApp(project.title)}
-                        className="flex-1"
+                        className="flex-1 hover:bg-white hover:text-black text-white bg-[#dc2751] border-none rounded-3xl"
                       >
                         <MessageCircle className="mr-2 w-4 h-4" />
                         Similar Project

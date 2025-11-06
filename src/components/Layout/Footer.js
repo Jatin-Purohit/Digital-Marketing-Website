@@ -54,7 +54,7 @@ const Footer = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="bg-black rounded-lg p-8 mb-16 border border-white/20"
+          className="bg-black rounded-3xl p-8 mb-16 border border-white/20"
         >
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
@@ -70,9 +70,9 @@ const Footer = () => {
               <input
                 type="email"
                 placeholder="Enter your email address"
-                className="flex-1 px-6 py-4 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-yellow transition-all duration-300"
+                className="flex-1 px-6 py-4 bg-white/10 border border-white/20 rounded-3xl text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-yellow transition-all duration-300"
               />
-              <Button className="px-8 py-4 rounded-lg hover:bg-white hover:text-black  rounded-3xl">
+              <Button className="px-8 py-4  hover:bg-white hover:text-black  rounded-3xl">
                 Subscribe
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
